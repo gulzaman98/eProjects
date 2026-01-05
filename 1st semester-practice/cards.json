@@ -1,0 +1,26 @@
+[
+    {
+        "title" : "Blueberry Juice",
+        "images": "Assetss/img/blueberry-juice.png"
+    },
+
+    {
+        "title": "DragonFruit Juice",
+        "images" : "Assetss/img/dragon-juice.png"
+    },
+
+    {
+        "title": "Grapes Juice",
+        "images":"Assetss/img/grapes.png"
+    },
+
+    {
+        "title": "Lemon Juice",
+        "images":"Assetss/img/lemon.png"
+    },
+
+    {
+        "title": "Lime Juice",
+        "images": "Assetss/img/lime.png"
+    }
+]

@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+
+.first-container{
+    height: 100px;
+    /* display: flex; */
+    background-color: #BC032D;
+    padding: 10px;
+}
+
+.navbar{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    color: white;
+    padding: 0px 40px;
+    margin-top: 10px;
+}
+
+.logo{
+    font-weight: bold;
+    font-size: 40px;
+    font-family: 'poppins', sans-serif
+}
+
+.links ul{
+    display: flex;
+    gap: 20px;
+}
+
+.links ul li{
+    list-style: none;
+    color: white;
+    font-family: 'poppins', sans-serif;
+    font-size: 20px;
+}
+
+.links ul li:hover{
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+/* HERO CONTAINER */
+
+.hero-container{
+    position: relative;
+    height: 750px;
+    background-image: url(./Assetss/img/home\ image\ cane.png);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+.hero-container h1{
+    font-family: 'poppins', sans-serif;
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.stroked-text{
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+    font-weight: bold;
+}
+
+
+/* CARDS SECTION */
+
+.card-section{
+    padding: 80px 60px;
+    background-color: #f7e1cd;
+    text-align: center;
+}
+
+.section-title{
+    font-size: 30px;
+    font-family: 'poppins', sans-serif;
+    margin-bottom: 50px;
+}
+
+.card-title{
+
+    margin-top: 12px;
+    font-size: 20px;
+    font-family: 'poppins', sans-serif;
+    font-weight: 800;
+
+}
+
+
+.cards-container{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 20px;
+}
+
+.card{
+    border-radius: 15px;
+    box-shadow:  0 10px 30px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease , box-shadow 0.3s ease;
+    background: transparent;
+    overflow: hidden;
+    
+}
+
+.card-wrapper{
+
+    text-align: center;
+
+}
+
+
+.card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+    display: block;
+    /* margin-bottom: 10px; */
+}
+
+.card h3{
+    font-size: 15px;
+    margin-bottom: 10px;
+}
+
+
+
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);;
+}
+
+
